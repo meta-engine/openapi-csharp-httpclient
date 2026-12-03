@@ -2,6 +2,14 @@
 
 See the [NuGet library versions](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient#versions-body-tab) and [.NET tool versions](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient.Tool#versions-body-tab) for the full release history.
 
+## 1.1.2
+
+[NuGet library](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient/1.1.2) · [.NET tool](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient.Tool/1.1.2)
+
+### Bug Fixes
+
+- **JSON Merge Patch preserves omitted fields and explicit nulls.** Generated C# clients using `application/merge-patch+json` omit an unassigned property, send JSON `null` when you explicitly assign null, and send the supplied value otherwise. Regenerate your client with 1.1.2 to get the fix. Ordinary JSON request behavior is unchanged.
+
 ## 1.1.0
 
 [`MetaEngine.CSharp.OpenApi.HttpClient`](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient/1.1.0) and [`MetaEngine.CSharp.OpenApi.HttpClient.Tool`](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient.Tool/1.1.0)
