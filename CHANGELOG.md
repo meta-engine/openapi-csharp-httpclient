@@ -2,6 +2,14 @@
 
 See the [NuGet library versions](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient#versions-body-tab) and [.NET tool versions](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient.Tool#versions-body-tab) for the full release history.
 
+## 2.0.0
+
+Retried binary uploads restore the stream position. The caller owns the stream. The NuGet API adds optional input-to-symbol change attribution.
+
+**Migration** Dispose the upload stream after the operation completes. If you implement or mock the NuGet interfaces, add `WithChangeAttribution()` and `Execute(out OpenApiChangeAttribution)` to the corresponding types.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient/2.0.0)
+
 ## 1.1.2
 
 [NuGet library](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient/1.1.2) · [.NET tool](https://www.nuget.org/packages/MetaEngine.CSharp.OpenApi.HttpClient.Tool/1.1.2)

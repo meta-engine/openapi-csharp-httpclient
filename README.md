@@ -48,6 +48,12 @@ Use the repository-local `./node_modules/.bin/metaengine` command.
 
 ---
 
+## Upgrading to 2.0.0
+
+Dispose the upload stream after the operation completes. If you implement or mock the NuGet interfaces, add `WithChangeAttribution()` and `Execute(out OpenApiChangeAttribution)` to the corresponding types.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 Version 1.1.0 of the .NET tool and NuGet library generates C# clients for HTTP `QUERY` operations in OpenAPI 3.2 specifications, including JSON request bodies.
@@ -56,17 +62,17 @@ Version 1.1.0 of the .NET tool and NuGet library generates C# clients for HTTP `
 
 ```bash
 # Global (available everywhere)
-dotnet tool install -g MetaEngine.CSharp.OpenApi.HttpClient.Tool
+dotnet tool install -g MetaEngine.CSharp.OpenApi.HttpClient.Tool --version 2.0.0
 
 # Or pin it to a repo (local tool manifest)
 dotnet new tool-manifest        # once per repo
-dotnet tool install MetaEngine.CSharp.OpenApi.HttpClient.Tool
+dotnet tool install MetaEngine.CSharp.OpenApi.HttpClient.Tool --version 2.0.0
 ```
 
 ### NuGet library
 
 ```bash
-dotnet add package MetaEngine.CSharp.OpenApi.HttpClient --version 1.1.0
+dotnet add package MetaEngine.CSharp.OpenApi.HttpClient --version 2.0.0
 ```
 
 ```csharp
